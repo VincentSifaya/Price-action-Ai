@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Price Action AI Simulator</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 20px;
+  background: #101827;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header { margin-bottom: 25px; }
+h1 { color: #4ade80; font-size: 25px; }
+.subtitle { color: #aab7ca; }
+.card {
+  background: #1c293b;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+.label { color: #aab7ca; font-size: 13px; }
+.value { font-size: 20px; margin-top: 8px; }
+.green { color: #4ade80; }
+.yellow { color: #facc15; }
+button {
+  background: #16a34a;
+  color: white;
+  border: 0;
+  padding: 13px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 16px;
+}
+#result { margin-top: 15px; line-height: 1.6; }
+footer { color: #94a3b8; font-size: 12px; margin-top: 25px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>PRICE ACTION AI</h1>
+<p class="subtitle">Educational Trading Simulator</p>
+</header>
+
+<div class="card">
+<div class="label">MARKET DIRECTION</div>
+<div class="value green">UPTREND</div>
+</div>
+
+<div class="card">
+<div class="label">ANALYSIS TIMEFRAME</div>
+<div class="value">1 Minute</div>
+</div>
+
+<div class="card">
+<div class="label">LIQUIDITY STATUS</div>
+<div class="value yellow">Awaiting analysis</div>
+</div>
+
+<div class="card">
+<h3>Market Analysis</h3>
+<p>Study the following market concepts:</p>
+<ul>
+<li>Price Action</li>
+<li>Support and Resistance</li>
+<li>Liquidity Sweeps</li>
+<li>Break of Structure (BOS)</li>
+<li>Change of Character (CHoCH)</li>
+<li>Fair Value Gaps (FVG)</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Educational Signal Analysis</h3>
+<button onclick="analyse()">Analyse Example</button>
+<div id="result"></div>
+</div>
+
+<footer>
+For education and simulation only.
+Not connected to live markets or Pocket Option.
+</footer>
+
+<script>
+function analyse() {
+ document.getElementById("result").innerHTML =
+ "<strong class='yellow'>Example analysis:</strong><br>" +
+ "Market direction: Uptrend<br>" +
+ "Liquidity: Requires confirmation<br>" +
+ "Structure: Requires confirmation<br>" +
+ "Signal: WAIT — insufficient market evidence.";
+}
+</script>
+
+</body>
+</html>
